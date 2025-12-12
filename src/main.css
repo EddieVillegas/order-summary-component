@@ -1,0 +1,58 @@
+:root {
+  --gray: #717FA6;
+  --purple: #766CF1;
+  --blue950: #1F2E55;
+  --blue700: #382AE1;
+  --blue150: #D6E1FF;
+  --blue100: #E0E8FF;
+  --blue50: #F7F9FF;
+
+  --fs-700: 1.75rem;
+  --fs-400: 1rem;
+  --fs-300: 0.875rem;
+
+  --fw-400: 500;
+  --fw-700: 700;
+  --fw-900: 900;
+}
+
+*, 
+*::after, 
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Red Hat Display", sans-serif;
+  font-size: var(--fs-400);
+  font-weight: var(--fw-400);
+  background-color: var(--blue100);
+
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+}
+
+h1, h2, h3 {
+  line-height: 1.1;
+}
+
+.red-hat-display-black> {
+  font-family: "Red Hat Display", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.red-hat-display-bold> {
+  font-family: "Red Hat Display", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.red-hat-display-medium> {
+  font-family: "Red Hat Display", sans-serif;
+  font-weight: 500;
+  font-style: normal;
+}
